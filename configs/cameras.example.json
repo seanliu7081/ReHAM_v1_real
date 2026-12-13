@@ -1,0 +1,8 @@
+{
+  "fps": 15,
+  "cameras": {
+    "external_left":  {"serial": "", "color_size": [1280, 800], "depth_size": [1280, 720]},
+    "external_right": {"serial": "", "color_size": [1280, 800], "depth_size": [1280, 720]},
+    "wrist":          {"serial": "", "color_size": [640, 360],  "depth_size": [640, 360]}
+  }
+}

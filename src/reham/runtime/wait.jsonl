@@ -1,0 +1,2 @@
+{"s":"exec","why":"check the sensors and controller","meas":[],"ops":["wait 1"],"boxes":null}
+{"s":"done","why":"end the smoke test","meas":[],"ops":[],"boxes":null}

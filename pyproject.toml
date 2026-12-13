@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reham-v1-real"
+version = "0.1.0"
+description = "ReHAM single-arm PiPER-X development tools and three-view D455 capture"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24"]
+
+[project.optional-dependencies]
+cameras = ["pyrealsense2"]
+offline = ["scipy", "opencv-python-headless", "torch"]
+
+[project.scripts]
+reham-real = "reham.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["reham*", "traceplan*"]
+
+[tool.setuptools.package-data]
+"reham.runtime" = ["wait.jsonl"]
